@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bachao Khana | Share Hope</title>
+
+<!-- CSS FILE LINK -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">🍲 Bachao <span>Khana</span></div>
+    <nav>
+      <a href="#food">Find Food</a>
+      <a href="#donate">Donate</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="tag" style="background:#ffffff20;color:white">
+        COMMUNITY FOOD-SHARING PROJECT
+      </span>
+      <h1>Good food deserves<br>a second chance.</h1>
+      <p>Restaurants, shops and families can share extra food with people and community organisations. Less waste, more hope.</p>
+      <a href="#food">
+        <button class="btn orange">Find available food ↓</button>
+      </a>
+    </div>
+
+    <div class="hero-card">
+      <strong id="heroMeals">0</strong>
+      <span>meals shared in this demo</span>
+      <p>Every listing can make a difference. Share surplus food safely and arrange pickup directly.</p>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<div class="stats">
+  <div class="stat">
+    <b id="availableCount">0</b>
+    <span>Available food listings</span>
+  </div>
+  <div class="stat">
+    <b id="claimedCount">0</b>
+    <span>Listings claimed</span>
+  </div>
+  <div class="stat">
+    <b id="mealCount">0</b>
+    <span>Estimated meals shared</span>
+  </div>
+</div>
+
+<section id="food">
+  <div class="section-head">
+    <h2>Available food</h2>
+    <div class="controls">
+      <input id="search" placeholder="Search food or area..." aria-label="Search food">
+      <select id="category">
+        <option value="all">All categories</option>
+        <option>Meals</option>
+        <option>Bakery</option>
+        <option>Fruits</option>
+        <option>Vegetables</option>
+        <option>Other</option>
+      </select>
+    </div>
+  </div>
+  <div class="food-grid" id="foodGrid"></div>
+</section>
+
+<section class="panel" id="donate">
+  <h2>Share extra food ❤️</h2>
+  <p style="color:var(--muted);font-size:14px">
+    Add a listing for food that is safe to eat. Use a realistic pickup time and location.
+  </p>
+
+  <form id="donateForm">
+    <div class="form-grid">
+
+      <div class="field">
+        <label for="foodName">Food name *</label>
+        <input id="foodName" required placeholder="e.g. Vegetable biryani">
+      </div>
+
+      <div class="field">
+        <label for="foodCategory">Category *</label>
+        <select id="foodCategory" required>
+          <option>Meals</option>
+          <option>Bakery</option>
+          <option>Fruits</option>
+          <option>Vegetables</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="quantity">Quantity / servings *</label>
+        <input id="quantity" type="number" min="1" required placeholder="e.g. 10">
+      </div>
+
+      <div class="field">
+        <label for="expiry">Best before / pickup deadline *</label>
+        <input id="expiry" type="datetime-local" required>
+      </div>
+
+      <div class="field">
+        <label for="area">Pickup area *</label>
+        <input id="area" required placeholder="e.g. Gulshan-e-Iqbal, Karachi">
+      </div>
+
+      <div class="field">
+        <label for="donor">Donor name / restaurant *</label>
+        <input id="donor" required placeholder="e.g. ABC Restaurant">
+      </div>
+
+      <div class="field full">
+        <label for="details">Notes (optional)</label>
+        <textarea id="details" placeholder="Pickup instructions, ingredients or allergy information..."></textarea>
+      </div>
+
+    </div>
+
+    <button class="btn" type="submit">＋ Publish food listing</button>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  Built for CodeStorm Hack Day Karachi · Bachao Khana — Don't Waste Food, Share Hope.
+</footer>
+
+<div class="notice" id="notice" role="status"></div>
+
+<!-- JAVASCRIPT FILE LINK -->
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,366 @@
+:root{
+--green:#168653;
+--dark:#123b2b;
+--mint:#eaf7ef;
+--orange:#ffb454;
+--ink:#17231d;
+--muted:#65736b;
+--white:#fff
+}
+
+*{
+box-sizing:border-box
+}
+
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#f7faf7;
+color:var(--ink)
+}
+
+header{
+background:var(--white);
+border-bottom:1px solid #e5eee7;
+position:sticky;
+top:0;
+z-index:5
+}
+
+.nav{
+max-width:1100px;
+margin:auto;
+padding:15px 20px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:14px
+}
+
+.logo{
+font-size:22px;
+font-weight:800;
+color:var(--dark)
+}
+
+.logo span{
+color:var(--green)
+}
+
+nav a{
+color:var(--ink);
+text-decoration:none;
+margin-left:18px;
+font-weight:600;
+font-size:14px
+}
+
+.hero{
+background:linear-gradient(120deg,#123b2b,#168653);
+color:white;
+padding:55px 20px
+}
+
+.hero-inner{
+max-width:1100px;
+margin:auto;
+display:grid;
+grid-template-columns:1.4fr 1fr;
+gap:30px;
+align-items:center
+}
+
+.hero h1{
+font-size:clamp(32px,5vw,52px);
+line-height:1.05;
+margin:0 0 15px
+}
+
+.hero p{
+line-height:1.6;
+color:#e0f1e6;
+max-width:580px
+}
+
+.hero-card{
+background:#ffffff18;
+border:1px solid #ffffff35;
+border-radius:20px;
+padding:24px
+}
+
+.hero-card strong{
+font-size:42px;
+display:block
+}
+
+.hero-card span{
+color:#e0f1e6
+}
+
+.btn{
+border:0;
+border-radius:10px;
+padding:12px 17px;
+font-weight:700;
+cursor:pointer;
+background:var(--green);
+color:white
+}
+
+.btn.light{
+background:white;
+color:var(--dark);
+margin-top:8px
+}
+
+.btn.orange{
+background:var(--orange);
+color:#38250a
+}
+
+main{
+max-width:1100px;
+margin:32px auto;
+padding:0 20px
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:14px;
+margin-bottom:28px
+}
+
+.stat,.panel,.food-card{
+background:white;
+border:1px solid #e6eee8;
+border-radius:16px;
+padding:18px
+}
+
+.stat b{
+font-size:28px;
+color:var(--green);
+display:block;
+margin-bottom:5px
+}
+
+.stat span{
+color:var(--muted);
+font-size:13px
+}
+
+.section-head{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:12px;
+margin:28px 0 15px
+}
+
+.section-head h2{
+margin:0;
+color:var(--dark)
+}
+
+.controls{
+display:flex;
+gap:10px;
+flex-wrap:wrap
+}
+
+.controls input,
+.controls select,
+.panel input,
+.panel select,
+.panel textarea{
+border:1px solid #d6e2d9;
+border-radius:9px;
+padding:11px;
+font:inherit;
+background:white;
+min-width:0
+}
+
+.food-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px
+}
+
+.food-card{
+padding:0;
+overflow:hidden
+}
+
+.food-emoji{
+height:115px;
+background:var(--mint);
+display:grid;
+place-items:center;
+font-size:54px
+}
+
+.food-content{
+padding:16px
+}
+
+.food-content h3{
+margin:0 0 7px
+}
+
+.food-content p{
+margin:6px 0;
+color:var(--muted);
+font-size:13px;
+line-height:1.45
+}
+
+.tag{
+display:inline-block;
+background:#eaf7ef;
+color:#137347;
+padding:5px 8px;
+border-radius:30px;
+font-size:11px;
+font-weight:700;
+margin-bottom:8px
+}
+
+.food-bottom{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:8px;
+margin-top:13px
+}
+
+.food-bottom small{
+color:var(--muted)
+}
+
+.panel{
+margin-top:28px
+}
+
+.form-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px
+}
+
+.panel label{
+display:block;
+font-size:13px;
+font-weight:700;
+color:var(--dark);
+margin-bottom:5px
+}
+
+.field{
+display:flex;
+flex-direction:column;
+gap:5px
+}
+
+.field.full{
+grid-column:1/-1
+}
+
+.panel textarea{
+min-height:75px;
+resize:vertical
+}
+
+.panel button{
+margin-top:14px
+}
+
+.empty{
+padding:35px;
+text-align:center;
+color:var(--muted);
+background:white;
+border:1px dashed #cad9ce;
+border-radius:14px;
+grid-column:1/-1
+}
+
+footer{
+text-align:center;
+padding:28px;
+color:var(--muted);
+font-size:13px
+}
+
+.notice{
+position:fixed;
+bottom:18px;
+left:50%;
+transform:translateX(-50%);
+background:#123b2b;
+color:white;
+padding:12px 18px;
+border-radius:10px;
+display:none;
+z-index:10;
+box-shadow:0 5px 25px #0002
+}
+
+@media(max-width:760px){
+
+.hero-inner{
+grid-template-columns:1fr
+}
+
+.food-grid{
+grid-template-columns:1fr 1fr
+}
+
+.stats{
+gap:8px
+}
+
+.stat{
+padding:13px
+}
+
+.stat b{
+font-size:23px
+}
+
+nav a{
+margin-left:8px;
+font-size:12px
+}
+
+}
+
+@media(max-width:480px){
+
+.food-grid{
+grid-template-columns:1fr
+}
+
+.form-grid{
+grid-template-columns:1fr
+}
+
+.field.full{
+grid-column:auto
+}
+
+.nav{
+padding:12px
+}
+
+.logo{
+font-size:18px
+}
+
+.hero{
+padding:40px 18px
+}
+
+}
